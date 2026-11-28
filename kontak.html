@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontak — Faaizun</title>
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-page">
+<header>
+ <a class="logo" href="index.html">Faaizun</a>
+ <nav aria-label="Menu utama">
+  <a href="index.html">Beranda</a>
+  <a href="galeri.html">Galeri</a>
+  <a href="kontak.html" aria-current="page">Kontak</a>
+ </nav>
+</header>
+<main>
+ <div class="ph"><h2 data-split>My kontak ana</h2><p>Ceritakan proyek Anda. Saya balas jika Saya Bisa.</p></div>
+ <div class="contact">
+  <div class="info" data-reveal>
+   <a href="mailto:halo@contoh.com">halo</a>
+   <a href="https://instagram.com/" rel="noopener">@faiztugas152</a>
+   <p>Purwokerto, Jawa Tengah<br>Senin–Hari Kiamat, 09.00–99.99 WAN</p>
+   <div class="open"><span class="dot" aria-hidden="true"></span>Biasanya membalas dalam 24 jam</div>
+  </div>
+  <form id="f" data-reveal style="--d:140ms">
+   <label>Nama<input name="nama" required autocomplete="name"></label>
+   <label>Email<input name="email" type="email" required autocomplete="email"></label>
+   <label>Pesan<textarea name="pesan" required></textarea></label>
+   <button class="btn" type="submit">Kirim pesan</button>
+   <p class="msg" id="msg" role="status"></p>
+  </form>
+ </div>
+</main>
+<footer>© 2026 faiznnclhnt. Seluruhnya Hanya Milik ALLAH.</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+ e.preventDefault();
+ var d=new FormData(e.target);
+ var body='Nama: '+d.get('nama')+'\n\n'+d.get('pesan');
+ location.href='mailto:halo@contoh.com?subject='+encodeURIComponent('Pesan dari '+d.get('nama'))+'&body='+encodeURIComponent(body);
+ document.getElementById('msg').textContent='Aplikasi email Anda akan terbuka. Tekan kirim di sana untuk menyelesaikan.';
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
